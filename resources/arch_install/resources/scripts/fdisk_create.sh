@@ -42,24 +42,24 @@ lsblk -o NAME,SIZE,LABEL | awk -v drive="$for_awk" '{
         else print $0
         }'
 sleep 2
-echo -e ${RED}${bold}
-read -p "Continue ? ALL DATA WILL BE LOST ON THIS USB: (y/n)?" choice
-echo -e ${NC} 
-while true; do
-  read -p "Enter choice (y/n): " choice
-  case "$choice" in
-    y|Y ) echo "yes"; break;;
-    n|N ) echo "no"; break;;
-    * ) echo "invalid, please try again";;
-  esac
-done
-if [[ "$choice" == "n" ||  "$choice" == "N" ]]; then
-	exit 1
-elif [[ "$choice" == "y" ||  "$choice" == "yes" ||  "$choice" == "Y" ||  "$choice" == "YES" ]]; then 
-		:
-else
-	exit 1
-fi
+
+echo -e "${RED}${bold}"
+read -p "Continue? ALL DATA WILL BE LOST ON THIS USB! (y/n): " choice
+echo -e "${NC}"
+
+case "$choice" in
+    y|Y|yes|YES)
+        echo "Continuing..."
+        ;;
+    n|N|no|NO)
+        echo "Operation cancelled."
+        exit 1
+        ;;
+    *)
+        echo "Invalid choice. Operation cancelled."
+        exit 1
+        ;;
+esac
 
 esp_partition="$usb_mount""1"
 root_partition="$usb_mount""2"
