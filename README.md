@@ -1,4 +1,4 @@
-# Archus-b (Windows Edition) — Auto Arch USB Boot Medium Creator
+# Archus-b (Windows Edition) - Auto Arch USB Boot Medium Creator
 
 > Prepare a bootable **Arch Linux** USB **from Windows 10/11** using **WSL2 + usbipd-win**. This edition automates prerequisites on Windows, passes a physical USB stick into WSL (Debian), and then reuses the Linux pipeline to partition, download, verify and install Arch on the USB device.
 
@@ -14,7 +14,6 @@ https://www.youtube.com/watch?v=n-ilkv_zAYU - Link where you can find informatio
 
 ---
 
-- USB storage capacity not greater than < 32 GB (Larger are not recognized during boot [EFI partition in FAT format])
 - The USB drive should not contain an EFI partition before mounting in WSL: 
 ![obraz](https://github.com/user-attachments/assets/4ede94f0-28da-42ce-9c68-6e8ba58d172e)
 
