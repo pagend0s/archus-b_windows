@@ -163,4 +163,4 @@ The script uses tools distributed by MS and a verified Arch linux image availabl
 # Additional INFO ;)
 If you think I deserve a ☕️, you can send a few 🪙 to Bitcoin address:
 
-1HAK5X4JjnBsJyAaQnpwMMkJRi1MeV7hp3
+14B1wyoDSUsJwhViK6TQ9MXduWUGshMLsX
